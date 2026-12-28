@@ -1,0 +1,7 @@
+id = "ste100"
+name = "STE100 Style Level"
+version = "1.0.0"
+contract = "1.22"
+description = "Composer pill, slider and commands that set the ASD-STE100 response style level from 0 to 100%"
+entry = "init.js"
+capabilities = ["server-write"]
